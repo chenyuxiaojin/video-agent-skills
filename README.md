@@ -128,3 +128,5 @@ Yes. Every skill can be triggered independently with a natural-language phrase (
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin — free for personal, educational and other noncommercial use; commercial use requires permission.
+
+**Additional permission:** you may use it to make your own videos, and those videos may be used commercially. Reselling it, or bundling it into a paid product, is not allowed.

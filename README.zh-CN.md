@@ -128,3 +128,5 @@ git clone https://github.com/chenyuxiaojin/video-agent-skills.git
 ## 开源协议
 
 [PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
+
+**额外允许**：用它做你自己的视频，视频可以商用。转卖它本身，或打包进收费产品，不行。
