@@ -4,7 +4,7 @@
 
 > video-agent-skills 是一套 Claude Code 多 Agent 技能组，把一个视频选题变成达芬奇 / 剪映可直接导入的时间轴——从调研到发布，一条流水线。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![Skills: 11](https://img.shields.io/badge/Skills-11-blue.svg)](.)
 [![Platform: Claude Code](https://img.shields.io/badge/Platform-Claude%20Code-blueviolet.svg)](https://claude.ai/code)
 
@@ -127,4 +127,4 @@ git clone https://github.com/chenyuxiaojin/video-agent-skills.git
 
 ## 开源协议
 
-[MIT](LICENSE) © 2026 chenyuxiaojin
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin。个人、学习等非商业用途随便用、随便改；商用请先联系作者。

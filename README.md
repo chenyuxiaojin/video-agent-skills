@@ -4,7 +4,7 @@
 
 > video-agent-skills is a multi-agent team of Claude Code skills that turns a video topic into a DaVinci/CapCut-ready timeline — from research to publish.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![Skills: 11](https://img.shields.io/badge/Skills-11-blue.svg)](.)
 [![Platform: Claude Code](https://img.shields.io/badge/Platform-Claude%20Code-blueviolet.svg)](https://claude.ai/code)
 
@@ -127,4 +127,4 @@ Yes. Every skill can be triggered independently with a natural-language phrase (
 
 ## License
 
-[MIT](LICENSE) © 2026 chenyuxiaojin
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 chenyuxiaojin — free for personal, educational and other noncommercial use; commercial use requires permission.
